@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi there, I'm Emilio👋 
 
-<!--
-**gariem/gariem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+🧬 **Metagenomics** | 🦠 **Microbiome** | 💻 **Bioinformatics** | 👨‍💻 **Computer Science**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a PhD researcher at the Technical University of Munich, passionate about bioinformatics, metagenomics, and developing tools to understand complex biological systems.
+
+### Research Interests:
+- **Metagenomics & Microbiome:** Unraveling microbial communities and their impact on human health.
+- **Viromics:** Studying viral signals and host interactions within microbiomes.
+- **Bioinformatics Pipelines:** Developing high-performance workflows for large-scale data analysis.
+- **Open Science:** Sharing code, protocols, and resources to foster collaborative research.
+
+### Connect with me:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/gariem)
+[![BlueSky](https://img.shields.io/badge/BlueSky-Follow-007AFF?logo=bluesky)](https://bsky.app/profile/gariem.bsky.social)
+
+
