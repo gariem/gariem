@@ -14,5 +14,6 @@ I'm a PhD researcher at the Technical University of Munich, passionate about bio
 ### Connect with me:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/gariem)
 [![BlueSky](https://img.shields.io/badge/BlueSky-Follow-007AFF?logo=bluesky)](https://bsky.app/profile/gariem.bsky.social)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/gariem9/)
 
 
