@@ -6,7 +6,7 @@
 I'm a PhD researcher at the Technical University of Munich, passionate about bioinformatics, metagenomics, and developing tools to understand complex biological systems.
 
 ### Research Interests:
-- **Metagenomics & Microbiome:** Unraveling microbial communities and their impact on human health.
+- **Metagenomics & Microbiome:** Understanding microbial communities and their impact on human health.
 - **Viromics:** Studying viral signals and host interactions within microbiomes.
 - **Bioinformatics Pipelines:** Developing high-performance workflows for large-scale data analysis.
 - **Open Science:** Sharing code, protocols, and resources to foster collaborative research.
